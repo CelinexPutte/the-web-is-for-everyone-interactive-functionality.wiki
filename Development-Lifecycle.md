@@ -19,9 +19,31 @@ Als laatste heb ik een wireflow gemaakt:<br>
 # Bouwen
 **22-03-2023:**
 
+Bla
+
+**23-03-2023:**
+
+Bla
+
+**24-03-2023:**
+
+Bla
+
 # Integreren
 **24-03-2023:**
 
 Ik wilde mijn website live zetten via cyclic, maar blijkbaar mag je daar maar 3 repository's op linken. Ik moet dus nu opzoek naar een alternatief.
 
+**25-03-2023:**
+
+Ik heb mijn cyclic pagina van de vorige sprint verwijderd. Aangezien ik met dezelfde website (maar een ander deel daarvan) ben verdergegaan, heb ik dezelfde link gebruikt als voor deze sprint. Zo zijn beide projecten toch nog te zien.
+
 # Testen
+
+**24-03-2023:**
+
+Het ging tijdens de code en design review ook even over de toegankelijkheid. Ik had nog geen lighthousetest gedaan voor de reserveerpagina, dus die deed ik even. Hier de resultaten:
+
+<img src="https://user-images.githubusercontent.com/112859814/227713983-2bca00dc-041e-4d99-a325-f5f10062fa2f.jpg" alt="" width=400px><br>
+
+Die laatste 3 punten komen door de tekst 'smartzones' die boven de tegels staat. Dit contrast is niet goed. Misschien dat ik nog ga kijken naar een iets donkerdere kleur voor de tekst, maar misschien laat ik het zo aangezien die titel niet heel veel toegevoegde waarde heeft vind ik. 
