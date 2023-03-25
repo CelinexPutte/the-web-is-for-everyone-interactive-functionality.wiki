@@ -45,6 +45,8 @@ server.get('/book', (request, response) => {
 
 Om de ejs documenten wat overzichtelijker te houden, heb ik voor de menubalk met de smartzones een aparte partial gemaakt (aangezien deze op beide pagina's hetzelfde is). Vervolgens heb ik deze met `<%- include('./partials/zones') %>` weer in `index.ejs` en `book.ejs` gezet.
 
+Hierna ben ik begonnen met het formulier voor het reserveren. Ik heb voor deze opdrachtgever al eerder een formulier voor reserveren gemaakt ([sprint 5](https://github.com/CelinexPutte/fix-the-flow-interactive-website)), dus deze kon ik in eerste instantie kopiëren en plakken. Ook heb ik het stukje css daarvan meegenomen.
+
 **24-03-2023:**
 
 Bla
