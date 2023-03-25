@@ -19,7 +19,11 @@ Als laatste heb ik een wireflow gemaakt:<br>
 # Bouwen
 **22-03-2023:**
 
-Bla
+Vandaag heb ik mijn project opgezet. Ik ben begonnen met `npm init` om een package.json aan te maken. Vervolgens heb ik met `npm install express ejs` express en ejs geïnstalleerd voor dit project. Daarna ben ik begonnen met mijn server.js bestand op te zetten. Hierbij heb ik gebruik gemaakt van een 'standaard' document om de server te maken. Deze hebben we van Suus gekregen naar aanleiding van het college die ochtend. Ik heb alles wat van toepassing was aangepast (zoals de url en de routes).
+
+Ik heb geprobeerd de route naar de 'book' pagina werkend te krijgen, maar hier had ik wat problemen mee. Uiteindelijk (na even zoeken met docenten) bleek dat ik ergens een haakje teveel had gezet. Hierna werkte het linken naar deze pagina.
+
+Toen alles was klaargezet, heb ik de bestanden van het vorige project gekopieerd naar deze. Ik heb een document `book.ejs` aangemaakt in de views map. Hier heb ik de code van `index.ejs` in gekopieerd en op de plek van de placeholder van de kaart een `<h2>` gezet met 'Book'.
 
 **23-03-2023:**
 
