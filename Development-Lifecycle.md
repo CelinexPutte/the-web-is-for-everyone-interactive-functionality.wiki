@@ -27,7 +27,23 @@ Toen alles was klaargezet, heb ik de bestanden van het vorige project gekopieerd
 
 **23-03-2023:**
 
-Bla
+Aangezien ik de smartzones én reserveringen wilde inladen, moest ik even puzzelen met de routes. Uiteindelijk is het met hulp van Cathelijne gelukt. Dit is hoe we het hebben gedaan:
+
+``` js
+server.get('/book', (request, response) => {
+  let urlSmartzones = `${urlAPI}/smartzones`
+  fetchJson(urlSmartzones).then((smartzones) => {
+    let id = request.query.id || 'clene4gw60aqg0bunwwpawr1p'
+    let url = `${urlAPI}/reservations?id=${id}`
+    fetchJson(url).then((reservations) => {
+      let data = {smartzones: smartzones, reservations: reservations}
+      response.render('book', data)
+    })
+  })
+})
+```
+
+Om de ejs documenten wat overzichtelijker te houden, heb ik voor de menubalk met de smartzones een aparte partial gemaakt (aangezien deze op beide pagina's hetzelfde is). Vervolgens heb ik deze met `<%- include('./partials/zones') %>` weer in `index.ejs` en `book.ejs` gezet.
 
 **24-03-2023:**
 
