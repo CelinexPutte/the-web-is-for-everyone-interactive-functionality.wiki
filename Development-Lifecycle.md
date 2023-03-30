@@ -147,7 +147,38 @@ Als laatste deze dag heb ik nog een 'invalid' state gemaakt.
 
 **29-03-2023:**
 
-Bla
+Vandaag ben ik begonnen met het aanpassen van het datum inputveld. In plaats van automatisch de huidige datum pakken, heb ik nu ingesteld dat de gebruiker geen datum in het verleden kan selecteren. Dit heb ik gedaan door het woordje `value` aan te passen naar `min` in het stukje js.
+
+Vervolgens heb ik een `:hover` effect gemaakt voor de submit knop. Ik wilde dat de gradient kleur in een soepele beweging naar een solid kleur zou gaan. Na wat zoeken is het op de volgende manier gelukt in css:
+
+``` css
+.submit-button {
+    position: relative;
+    margin-top: 1rem;
+    height: calc(4rem - 1.2rem);
+    width: 22rem;
+    z-index: 1;
+}
+
+.submit-button::before {
+    position: absolute;
+    content: "";
+    z-index: -1;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    opacity: 0;
+    background: var(--purple-color);
+    transition: opacity 0.3s linear;
+}
+
+.submit-button:hover::before {
+    opacity: 1;
+}
+```
+
+Als laatste heb ik nog wat kleine dingetjes aangepast zoals de icons toevoegen bij 'now availible' en 'occupied', de knoppen 'book now' en 'book later' naar de formulierpagina gelinkt en het if-else statement voor 'now availible' en 'occupied' weggehaald (dit is voor nu te moeilijk i.v.m. rekenen met data en tijd).
 
 # Integreren
 **24-03-2023:**
