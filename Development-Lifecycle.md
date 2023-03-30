@@ -27,7 +27,7 @@ Toen alles was klaargezet, heb ik de bestanden van het vorige project gekopieerd
 
 **23-03-2023:**
 
-Aangezien ik de smartzones én reserveringen wilde inladen, moest ik even puzzelen met de routes. Uiteindelijk is het met hulp van Cathelijne gelukt. Dit is hoe we het hebben gedaan:
+Aangezien ik de smartzones én reserveringen wilde inladen, moest ik even puzzelen met de routes. Uiteindelijk is het met hulp van Cathelijne gelukt. Dit is hoe we het hebben gedaan in js:
 
 ``` js
 server.get('/book', (request, response) => {
@@ -74,7 +74,76 @@ Verder heb ik de styling van het formulier nog wat aangepast.
 
 **27-03-2023:**
 
-Bla
+Vandaag ben ik begonnen met het aanmaken van een `.env` bestandje. Hier heb ik de link naar de API in gezet.
+
+Vervolgens ben ik begonnen met het proberen te posten. Het posten gaat voor mijn opdracht door een reservering voor een smartzone te maken. Zelf begrijp ik er nog niet zo veel van, maar ik was toch zelf begonnen met behulp van het voorbeeld van Suus. Uiteindelijk met de hulp van Cathelijne heb ik de volgende code geschreven in js:
+
+``` js
+server.post('/book', (request, response) => {
+  console.log(request.body)
+  const url = urlAPI + "/reservations"
+  request.body.timeStart = request.body.dateStart + 'T' + request.body.timeStart + ':00Z';
+  request.body.timeEnd = request.body.dateEnd + 'T' + request.body.timeEnd + ':00Z';
+
+  postJson(url, request.body).then((data) => {
+    let newReservation = { ... request.body }
+    console.log(JSON.stringify(data), 'hoiiii')
+
+    if (data.success) {
+      response.redirect('/?reservationPosted=true') 
+    } else {
+      const errorMessage = data.message + "Some fields are not filled in (correctly)."
+      const newData = { error: errorMessage, values: newReservation }
+
+      let urlSmartzones = urlAPI + '/smartzones'
+        fetchJson(urlSmartzones).then((smartzones) => {
+          let id = request.query.id || "clene4gw60aqg0bunwwpawr1p"
+          let url = urlAPI + '/reservations?id=' + id
+            fetchJson(url).then((reservations) => {
+              let data = {smartzones: smartzones, reservations: reservations, newData}
+      response.render("book", data)
+            })
+        })
+    }
+  })
+})
+```
+
+Daarna heb ik aan het formulier `action="/book" method="post"` meegegeven. Vervolgens heb ik bij de select en input velden nog een `name="..."` toegevoegd. Op deze manier weet de API om welke gegevens het gaat. Het e-mailadres en kenteken zijn nog niet opgenomen in de API en heb ik daarom ook nog geen `name="..."` gegeven.
+
+Toen dat klaar was, ben ik me gaan verdiepen in het datum veld. Ik wilde graag dat de huidige datum meteen ingevuld wordt om het voor de gebruiker makkelijker te maken. Dit heb ik op de volgende manier gedaan in js:
+
+``` js
+const dateInput = document.getElementById('date-from');
+const dateOutput = document.getElementById("date-till");
+
+dateInput.value = formatDate();
+dateOutput.value = formatDate();
+
+function padTo2Digits(num) {
+  return num.toString().padStart(2, '0');
+}
+
+function formatDate(date = new Date()) {
+  return [
+    date.getFullYear(),
+    padTo2Digits(date.getMonth() + 1),
+    padTo2Digits(date.getDate()),
+  ].join('-');
+}
+
+dateInput.value = new Date().toISOString().split('T')[0];
+```
+
+Daarna is het ook nog gelukt om de datum die je als startdatum selecteert automatisch in te laden als einddatum. Dit is de code daarvoor in js:
+
+``` js
+dateInput.onchange = () => {
+    dateOutput.value = dateInput.value
+}
+```
+
+Als laatste deze dag heb ik nog een 'invalid' state gemaakt.
 
 **29-03-2023:**
 
