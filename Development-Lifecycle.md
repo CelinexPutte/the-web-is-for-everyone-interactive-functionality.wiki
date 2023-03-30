@@ -49,7 +49,28 @@ Hierna ben ik begonnen met het formulier voor het reserveren. Ik heb voor deze o
 
 **24-03-2023:**
 
-Bla
+Vandaag heb ik voor het eerst een custom scrollbar gemaakt. Eerst had ik de pagina op `overflow: hidden` staan, maar het bleek dat het dan niet duidelijk was dat er meer op de pagina stond. Aangezien ik de standaard scrollbar niet zo mooi vind, heb ik opgezocht hoe je die kan stylen. Dit heb ik op de volgende manier gedaan in css:
+
+``` css
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--purple-color); 
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--purple-color); 
+}
+```
+
+Verder heb ik de styling van het formulier nog wat aangepast.
 
 **27-03-2023:**
 
