@@ -204,6 +204,14 @@ Vervolgens heb ik een `:hover` effect gemaakt voor de submit knop. Ik wilde dat 
 
 Als laatste heb ik nog wat kleine dingetjes aangepast zoals de icons toevoegen bij 'now availible' en 'occupied', de knoppen 'book now' en 'book later' naar de formulierpagina gelinkt en het if-else statement voor 'now availible' en 'occupied' weggehaald (dit is voor nu te moeilijk i.v.m. rekenen met data en tijd).
 
+**31-03-2023:**
+
+Bla (Zones linken aan reserveerformulier)
+
+**03-04-2023:**
+
+Bla (Selected state /book)
+
 # Integreren
 **24-03-2023:**
 
@@ -222,3 +230,7 @@ Het ging tijdens de code en design review ook even over de toegankelijkheid. Ik 
 <img src="https://user-images.githubusercontent.com/112859814/227713983-2bca00dc-041e-4d99-a325-f5f10062fa2f.jpg" alt="" width=400px><br>
 
 Die laatste 3 punten komen door de tekst 'smartzones' die boven de tegels staat. Dit contrast is niet goed. Misschien dat ik nog ga kijken naar een iets donkerdere kleur voor de tekst, maar misschien laat ik het zo aangezien die titel niet heel veel toegevoegde waarde heeft vind ik. 
+
+**31-04-2023:**
+
+Bla (testen oude devices/ browsers)
