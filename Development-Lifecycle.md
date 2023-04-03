@@ -1,4 +1,4 @@
-# Analyseren
+# # Analyseren
 **20-03-2023:**
 
 Vandaag hebben we de introductie van de sprint gekregen. Ik heb de instructies van de leertaak doorgelezen. Tijdens het lezen heb ik gekeken welke onderdelen ik al herkende uit eerdere sprints en welke nieuw waren. Ook heb ik gekeken hoe ik mijn leervraag (zoekfunctie) kon toepassen in deze sprint. Ik ben er achter gekomen dat ik deze misschien beter voor een andere sprint kan gebruiken, aangezien we nu met formulieren gaan werken.
@@ -15,6 +15,30 @@ Vervolgens heb ik snel een (breakdown)schets gemaakt:<br>
 
 Als laatste heb ik een wireflow gemaakt:<br>
 <img src="https://user-images.githubusercontent.com/112859814/227461168-047359cd-376f-4269-bcf3-f67513238fbc.jpg" alt="">
+
+**27-03-2023:**
+
+Vandaag hebben we een ontwerp opdracht met betrekking tot progressive enhancement gedaan. 
+
+_1. Teken de core functionality van de userstory in een wireflow._<br>
+Zorg dat je de verschillende states van het formulier en mogelijke errors tekent.
+
+Deze had ik op 20-03-2023 al gemaakt. Een foto van de wireflow vind je hier boven.
+
+_2. Teken de usable laag._<br>
+Bepaal de labels voor de formulier velden en waar ze komen te staan. Bepaal de placeholders van de inputvelden. Schets de feedback als een inputveld wordt geselecteerd en wat krijgt de gebruiker te zien als er niets is ingevuld.
+
+<img src="https://user-images.githubusercontent.com/112859814/229494233-08252240-747d-44b5-a7d0-889640c51961.jpg" alt="" width=600px>
+<img src="https://user-images.githubusercontent.com/112859814/229495423-9c8cecf0-6379-4ac5-ab51-af802e0d3b00.jpg" alt="" width=600px><br>
+
+_3. Teken de pleasurable laag._<br>
+Help de gebruiker met client side scripting en/of animaties. 
+
+<img src="https://user-images.githubusercontent.com/112859814/229495336-1e0769f1-e193-4758-8268-aac0b9d4af58.jpg" alt="" width=600px><br>
+
+**03-04-2023:**
+
+Controlflow
 
 # Bouwen
 **22-03-2023:**
