@@ -239,4 +239,17 @@ Die laatste 3 punten komen door de tekst 'smartzones' die boven de tegels staat.
 
 **31-04-2023:**
 
-Bla (testen oude devices/ browsers)
+Vandaag heb ik mijn website getest op een oud apparaat. Ik heb het getest op een iPod touch. Ik weet niet uit welk jaar deze kwam. Wel heb ik opgezocht dat deze gebruik maakte van IOS safari 6. Tijdens het bekijken van mijn eigen website (en andere websites) viel het op dat een groot deel van de css was weggevallen.
+
+Nou heb ik ook geen responsive website, maar mijn website zag er toch wel bijzonder uit:
+
+<img src="https://user-images.githubusercontent.com/112859814/230365080-f0f3df83-b495-4547-95e6-14783450fa02.jpg" alt="" width=400px><br>
+
+Vervolgens heb ik mijn website op verschillende browsers getest. Dit waren wel gewoon de nieuwste versies. Hier mijn bevindingen per browser:
+
+* Firefox: Custom scrollbar is weg, tabben door de website werkt niet optimaal, focus is niet duidelijk.
+* Chrome: Werkt zoals verwacht.
+* Edge: Werkt zoals verwacht.
+* Safari: Werkt zoals verwacht.
+
+Van deze browsers doet alleen firefox iets anders dan de bedoeling is. Waarschijnlijk wordt een custom scrollbar daar niet ondersteund. Misschien dat ik nog een eigen `:focus` ga maken zodat deze op elke browser duidelijk is.
