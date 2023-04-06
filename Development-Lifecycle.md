@@ -38,7 +38,13 @@ Help de gebruiker met client side scripting en/of animaties.
 
 **03-04-2023:**
 
-Controlflow
+Vandaag heb ik voor het eerst een controlflow gemaakt. Ik ben begonnen met het tekenen van een site map:
+
+<img src="https://user-images.githubusercontent.com/112859814/230363989-54c485cd-9a89-4c78-bc37-cd18b5b26133.jpg" alt="" height=400px><br>
+
+Vervolgens heb ik de controlflow getekend:
+
+<img src="https://user-images.githubusercontent.com/112859814/230364278-31480cd7-c30f-4a60-bd14-2f1f9053bfa8.jpg" alt="" width=600px><br>
 
 # Bouwen
 **22-03-2023:**
