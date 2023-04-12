@@ -212,11 +212,33 @@ Als laatste heb ik nog wat kleine dingetjes aangepast zoals de icons toevoegen b
 
 **31-03-2023:**
 
-Bla (Zones linken aan reserveerformulier)
+In het kader van progressive enhancement, wilde ik het voor de gebruiker gemakkelijker maken om te reserveren. Het is gelukt om de smartzone automatisch in te vullen als je op 'book now' of 'book later' klikt op de betreffende tegel. De volgende code is hiervoor gebruikt:
+
+``` ejs
+<option value="<%= smartzone.id %>" 
+    <% if (smartzone.id == selectedSmartzoneId) { %>
+        selected
+    <% } %>>
+    <%= smartzone.name %> (<%= smartzone.address %>, <%= smartzone.town %>)
+</option>
+```
+
+Daarbij moet wel in het server.js document de selectedSmartzoneId worden meegegeven aan de data.
+
+Verder is het ook gelukt om automatisch de huidige datum in te vullen als een gebruiker op 'book now' klikt. Zie hier de code:
+
+``` ejs
+<input type="date" id="date-from" name="dateStart" min="<%= new Date().toISOString().split('T')[0] %>" required 
+    <% if (time == "now") { %>
+        value="<%= new Date().toISOString().split('T')[0] %>"
+    <% } %>>
+```
+
+Ook hierbij moet in het server.js document 'time' worden meegegeven aan de data.
 
 **03-04-2023:**
 
-Bla (Selected state /book)
+Doordat ik code had toegevoegd om automatisch de smartzone in te vullen, werkte mijn disabled optie 'Choose your smartzone' niet meer. Na wat zoeken bleek dat in het server.js bestand `let id = request.query.id || "clene4gw60aqg0bunwwpawr1p"` stond. Hierdoor vulde hij automatisch 'clene4gw60aqg0bunwwpawr1p' in als er geen id was. Dit was niet de bedoeling als je op 'book' in de navigatiebar klikt. Door 'clene4gw60aqg0bunwwpawr1p' weg te halen werkt het weer zoals ik wil.
 
 # Integreren
 **24-03-2023:**
